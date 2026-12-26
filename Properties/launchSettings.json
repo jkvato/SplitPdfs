@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "Chopin example": {
+      "commandName": "Project",
+      "commandLineArgs": "\"Data/IMSLP111373-PMLP02344-FChopin_Preludes,_Op.28_Mikuli.pdf\" \"Data/PdfSplitGuide.csv\"",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}
